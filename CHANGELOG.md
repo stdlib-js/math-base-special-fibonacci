@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8b6d3a9`](https://github.com/stdlib-js/stdlib/commit/8b6d3a9e84e9bf9a504707ae99da5a7315d56c56) - **refactor:** use `constants/float64/nan` in `math/base/special/fibonacci` [(#12154)](https://github.com/stdlib-js/stdlib/pull/12154) _(by Puneet Dixit)_
 -   [`59c9969`](https://github.com/stdlib-js/stdlib/commit/59c9969a580e74428505ba91634607f110ec71bf) - **bench:** refactor to use string interpolation in `math/base/special` [(#11388)](https://github.com/stdlib-js/stdlib/pull/11388) _(by Karan Anand)_
 
 </details>
@@ -24,9 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Puneet Dixit
 
 </section>
 
